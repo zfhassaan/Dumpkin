@@ -1,0 +1,22 @@
+[package]
+name = "dump-and-die"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "DUMPKIN: dump and die for Laravel for Rust. PHP-style dd() and dump() for arrays, maps, JSON, and calculations."
+license = "MIT"
+readme = "README.md"
+keywords = ["dumpkin", "laravel", "dump-and-die", "debugging", "halloween"]
+categories = ["development-tools::debugging", "web-programming"]
+repository = "https://github.com/zfhassaan/dump-and-die"
+documentation = "https://docs.rs/dump-and-die"
+include = ["src/**", "assets/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "dumpkin"
+path = "src/lib.rs"
+
+[dependencies]
+laravel-rust = { version = "0.2", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
