@@ -1,25 +1,47 @@
 <template>
     <footer class="footer">
+        <div class="links">
+            <a href="#quickstart">Quickstart</a>
+            <a href="#docs">Documentation</a>
+            <a href="#api">API Reference</a>
+            <a href="https://github.com/zfhassaan/dump-and-die" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://crates.io/crates/dump-and-die" target="_blank" rel="noreferrer">crates.io</a>
+        </div>
         <p>
-            DUMPKIN &middot;
-            <a href="https://crates.io/crates/dump-and-die">crates.io</a> &middot;
-            <a href="https://docs.rs/dump-and-die">docs.rs</a> &middot;
-            <a href="https://github.com/zfhassaan/dump-and-die">GitHub</a> &middot;
-            MIT License
+            © 2026 DUMPKIN by
+            <a href="https://github.com/zfhassaan" target="_blank" rel="noreferrer">zfhassaan</a>.
+            Authored for Laravel for Rust. Released under the MIT License.
         </p>
     </footer>
 </template>
 
 <style scoped>
 .footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
     border-top: 1px solid var(--border);
+    padding: 1.5rem;
     text-align: center;
 }
 
-.footer p {
-    font-size: 0.8rem;
+.links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.links a {
     color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.links a:hover {
+    color: var(--text);
+}
+
+p {
+    color: var(--muted);
+    font-size: 0.82rem;
 }
 </style>

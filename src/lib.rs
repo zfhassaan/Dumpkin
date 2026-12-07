@@ -1,4 +1,4 @@
-//! DUMPKIN — dump and die for Laravel for Rust.
+//! DUMPKIN by zfhassaan — dump and die for Laravel for Rust.
 //!
 //! [`dd`] and [`dump`] print PHP-style arrays for JSON, maps, lists, and calculations.
 //! Register [`DumpkinServiceProvider`] so a browser shows the dump page.

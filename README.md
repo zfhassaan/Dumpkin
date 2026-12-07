@@ -16,9 +16,13 @@
 
 # DUMPKIN
 
+by [zfhassaan](https://github.com/zfhassaan)
+
 Dump and die for [Laravel for Rust](https://laravel.com/rust). The crates.io crate is `dump-and-die`. The Rust library is `dumpkin`.
 
-`dumpkin` · `laravel` · `laravel-rust` · `dd` · `dump` · `dump-and-die` · `debugging` · `halloween`
+Docs site: [zfhassaan.github.io/dump-and-die](https://zfhassaan.github.io/dump-and-die/#home) · source in `website/` · built output in `docs/`.
+
+`zfhassaan` · `dumpkin` · `laravel` · `laravel-rust` · `dd` · `dump` · `dump-and-die` · `debugging` · `halloween`
 
 Inspect values the way PHP Laravel does: print and continue with `dump`, or print and stop with `dd`. JSON, maps, lists, and calculations render as PHP-style arrays.
 
@@ -64,6 +68,7 @@ dumpkin::dump!(["net" => gross - expenses]);
 
 | | |
 | --- | --- |
+| Vendor | [zfhassaan](https://github.com/zfhassaan) |
 | Brand | DUMPKIN |
 | Crate | `dump-and-die` |
 | Library | `dumpkin` |
